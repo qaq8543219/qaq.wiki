@@ -1,4 +1,4 @@
-## 使用 的storageClass 是 rook-ceph-block 
+## 使用 的storageClass 是 [rook-ceph-block](https://github.com/rook/rook)
 ## 1. 移除 alameda with namespace alameda
 ## 建立檔案 alamedaservice.yaml 
     apiVersion: federatorai.containers.ai/v1alpha1  
