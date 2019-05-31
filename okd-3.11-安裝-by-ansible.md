@@ -26,13 +26,18 @@
     2  
 ### 每台機器都做 copy ssh key 的動作
     for x in 1 2 3 4; do ssh-copy-id 172.31.1.$x ; done
-### 加 host 到 master 那台的 /etc/hosts>
+### 加 host 到 master 那台的 /etc/hosts
 >127.0.0.1   localhost localhost.localdomain localhost4 localhost4.localdomain4  
 >::1         localhost localhost.localdomain localhost6 localhost6.localdomain6  
 >172.31.1.1 host1 console 172.31.1.1.nip.io  
 >172.31.1.2 host2  
 >172.31.1.3 host3  
 >172.31.1.4 host4  
+### copy master 上的 hosts 到其他台 compute 上
+master 的 ssh terminal 執行
+
+    for IP in 2 3 4 ; do scp /etc/hosts root@172.31.1.${IP}:/etc/hosts ; done
+
 ### 修改 master 上的 inventory-4nodes.ini 檔案
     cd ~/installcentos  
 >檔案格式  
