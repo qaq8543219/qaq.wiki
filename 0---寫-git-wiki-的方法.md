@@ -58,4 +58,8 @@
 # * 利用 http://\<\> 或是 https://\<\>來產生連結
 http:\/\/github.com/qaq8543219/qaq/wiki  
 樣式:  
-http://github.com/qaq8543219/qaq/wiki
+http://github.com/qaq8543219/qaq/wiki  
+
+# * 插圖  
+\!\[Alt text\]\(/path/to/img.jpg\)  
+![圖](https://github.com/qaq8543219/qaq/blob/master/IMG_7335.jpg)
