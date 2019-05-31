@@ -7,4 +7,4 @@
     oc new-app --template=oshinko-webui  
 
 登入 openshift webui  
-[Imgur](https://imgur.com/szKM75o)
+[oshinko webui](https://imgur.com/szKM75o)
