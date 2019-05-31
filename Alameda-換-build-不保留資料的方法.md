@@ -1,14 +1,14 @@
 ## 使用 的storageClass 是 [rook-ceph-block](https://github.com/rook/rook)
-## 1. 移除 alameda with namespace alameda
-## 建立檔案 alamedaservice.yaml 
+## 移除 alameda with namespace alameda
+### 建立檔案 alamedaservice.yaml 
     apiVersion: federatorai.containers.ai/v1alpha1  
     kind: AlamedaService  
       metadata:  
       name: my-alamedaservice  
       namespace: alameda  
     spec:  
-      enableexecution: true  
-      enablegui: true  
+      enableexecution: true  # can be 'true' or 'false'
+      enablegui: true  # enable grafana
       version: v0.3.11  
       prometheusservice: 'https://prometheus-k8s.openshift-monitoring:9091'  
       storages:       
@@ -22,17 +22,17 @@
           storageClassName: "rook-ceph-block"  
 
       
-## 2. 執行 oc 來移除 alameda 
+### 執行 oc 來移除 alameda 
     oc login -u admin
     oc project alameda 
     oc delete -f alamedaservice.yaml
 
-## 確認 alamede 移掉, 如果還有就用 oc delete -n alamea <item> 來清掉
+### 確認 alamede 移掉, 如果還有就用 oc delete -n alamea <item> 來清掉
     oc get all -n alameda    
     No resources found.
 
 
-## 3. 修改 federatorai-operator
+## 修改 federatorai-operator
 
     oc edit deployment -n federatorai federatorai-operator
 
@@ -42,7 +42,7 @@
 > :wq  存檔離開，就會自動換 operator 到 v0.2.7  
 
 
-## 4. 修改  alamedaservice.yaml 
+### 修改  alamedaservice.yaml 
 > 改這行  `version: v0.3.11`
 >  `version: v0.3.14`
 >  存檔離開
@@ -59,7 +59,7 @@
 > 都要 running
     oc get pod -n alameda
 
-## 5. 加上要被監測的應用，比如 alameda 自已
+## 加上要被監測的應用，比如 alameda 自已
 >建立一個 alamedascaler.yaml ,要注意 YAML 的縮排是兩個空白鍵 
 
     apiVersion: autoscaling.containers.ai/v1alpha1
@@ -84,18 +84,58 @@
     oc apply -f alamedascaler.yaml
 
 > 確認有成功
-> 看看 deploy 或是  deployment 有東西
+> deploy 或是  deployment 有list
 
     oc get alamedascaler -n alameda test -o yaml
     oc describe alamedascaler -n alameda test
 
-> deploymentconfigs: {} 和 deployments: {} 都是空的，代表 alamedascaler 設定失敗  
+> deploymentconfigs: {} 和 deployments: {} # 都是空的，代表 alamedascaler 設定失敗  
 > 通常是  matchLabels: 條件錯誤  
 > 比如要給 template: nginx-example  
-> 或是 app: alameda  
-> 或是 oshinko-type: worker  
+
+    matchLabels:  
+      template: nginx-example  
+
+> OR
+
+    matchLabels:  
+      app: alameda   
+    
+> OR
+
+    matchLabels:  
+      oshinko-type: worker  
+
+> OR
+
+    matchLabels:  
+      rook_cluster: rook-ceph  
+
+
+## 取得應用程式的 deployment or deploymentconfig
+
+    oc get deploy -n testnamespace  
+    oc get dc -n testnamespace  
+>
+    oc get deploy -n rook-ceph  
+    NAME                 DESIRED   CURRENT   UP-TO-DATE   AVAILABLE   AGE  
+    rook-ceph-mgr-a      1         1         1            1           8d  
+    rook-ceph-osd-id-0   1         1         1            1           8d  
+    rook-ceph-osd-id-1   1         1         1            1           8d  
+    rook-ceph-osd-id-2   1         1         1            1           8d  
+    rook-ceph-osd-id-3   1         1         1            1           8d  
+
 > 用 oc describe 看應用程式的設定檔裡的 label:  
 
-    oc describe dc -n <namespace> <deploymentconfig>
+    oc describe dc -n <namespace> <deploymentconfig>  
+>或是
 
->或 oc describe deploy -n <namespace> <deploy>
+    oc describe deploy -n <namespace> <deploy>  
+
+>For example:  
+
+    oc describe deploy -n rook-ceph rook-ceph-mgr-a
+    ....
+    Labels:                 app=rook-ceph-mgr  
+                            instance=a  
+                            rook_cluster=rook-ceph  
