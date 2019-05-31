@@ -2,7 +2,7 @@ Openshift 3.9 by ansible
 ----
 ## 測試 2 個 node的安裝，一個 master 一個 compute
 ----
-##  install OS: centOS 7.5 (1810) 4CPU 16GB Mem x 4
+##  install OS: centOS 7.5 (1810) 4CPU 16GB Mem x 2
 ##  On all nodes
 >設定 ip 跟 hostname
 
