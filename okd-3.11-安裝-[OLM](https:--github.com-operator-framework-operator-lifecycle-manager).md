@@ -1,0 +1,1 @@
+[OLM 是給okd 4.0 用的東西… ](https://github.com/operator-framework/operator-lifecycle-manager)
