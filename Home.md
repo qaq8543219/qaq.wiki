@@ -1,2 +1,1 @@
-Welcome to the qaq wiki!
-test
+盜墓(X)工作(0)筆記
