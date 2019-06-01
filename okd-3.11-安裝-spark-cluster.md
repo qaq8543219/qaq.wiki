@@ -10,7 +10,7 @@
 由 OKD 的 gui 登入 openshift webui  
 在 project 裡進 overview 點 oshinko-webui 右邊的連結到 spark cluster 的設定頁面。  
 
-[oshinko webui](https://imgur.com/szKM75o)
+![oshinko webui](https://github.com/qaq8543219/qaq/blob/master/szKM75o%20-%20Imgur.png)
 
 
 ## 安裝 apache-zeppelin
