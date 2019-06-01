@@ -23,7 +23,7 @@ Openshift 3.9 by ansible
     ssh-keygen -q -f ~/.ssh/id_rsa -N ""
     
 ### copy ssh key 到每個 node
-    for IP in 139 140 ; do ssh-copy-id 172.31.5.${IP} ; done
+    for IP in 141 142 ; do ssh-copy-id 172.31.5.${IP} ; done
     
 ### add hosts  to /etc/hosts
 
