@@ -118,7 +118,7 @@ Openshift 3.9 by ansible
     172.31.5.141 openshift_ip=172.31.5.141 openshift_schedulable=True
     
     [etcd]
-    172.31.5.142 openshift_ip=172.31.5.142
+    172.31.5.141 openshift_ip=172.31.5.141
     
     [nodes]
     172.31.5.141 openshift_schedulable=true openshift_node_group_name="master"
