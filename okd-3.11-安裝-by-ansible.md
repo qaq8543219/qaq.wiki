@@ -25,7 +25,7 @@
     2) Compute node only.
     2  
 ### 每台機器都做 copy ssh key 的動作
-    for x in 1 2 3 4; do ssh-copy-id 172.31.1.$x ; done
+    for IP in 1 2 3 4; do ssh-copy-id 172.31.1.$IP ; done
 ### 加 host 到 master 那台的 /etc/hosts
 >127.0.0.1   localhost localhost.localdomain localhost4 localhost4.localdomain4  
 >::1         localhost localhost.localdomain localhost6 localhost6.localdomain6  
