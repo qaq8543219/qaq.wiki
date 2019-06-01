@@ -69,6 +69,7 @@ Openshift 3.9 by ansible
     
 ### 在 master 準備 ansible 的設定   
 
+    cd openshift-ansible/   
     vi inventory.ini
 
 > ====================================================    
