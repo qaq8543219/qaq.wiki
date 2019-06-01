@@ -61,5 +61,7 @@ http:\/\/github.com/qaq8543219/qaq/wiki
 http://github.com/qaq8543219/qaq/wiki  
 
 # * 插圖  
-\!\[Alt text\]\(/path/to/img.jpg\)  
+第一步，把圖拖上 [github](https://github.com/qaq8543219/qaq)  
+第二步，引用的方法
+`![說明](/path/to/img.jpg)`   
 ![圖](https://github.com/qaq8543219/qaq/blob/master/IMG_7335.jpg)
