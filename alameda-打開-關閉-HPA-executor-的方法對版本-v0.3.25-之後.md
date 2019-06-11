@@ -17,7 +17,7 @@ edit alameda-executor-config
       enable: true   
 
 
-## reset pod    
+## reset executor pod    
 delete pod once      
 namespace alameda > Pods > alameda-executor-xxxxxx-xxxx     
 
@@ -42,7 +42,7 @@ edit alameda-executor-config
       enable: false   
 
 
-## reset pod    
+## reset executor pod    
 delete pod once      
 namespace alameda > Pods > alameda-executor-xxxxxx-xxxx     
 
