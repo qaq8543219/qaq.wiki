@@ -1,4 +1,4 @@
-#打開 HPA executor    
+# 打開 HPA executor    
 ## 改 config map   
 
 namespace alameda > Resources > Config Maps   
@@ -23,7 +23,7 @@ namespace alameda > Pods > alameda-executor-xxxxxx-xxxx
 
 
 
-#關閉 HPA executor    
+# 關閉 HPA executor    
 ## 改 config map   
 
 namespace alameda > Resources > Config Maps   
