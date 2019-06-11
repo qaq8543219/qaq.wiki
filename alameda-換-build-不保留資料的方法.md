@@ -42,8 +42,8 @@
 > :wq  存檔離開，就會自動換 operator 到 v0.2.7  
 
 
-### 修改  alamedaservice.yaml 
-> 改這行  `version: v0.3.11`
+### 修改  alamedaservice.yaml 設定要安裝的版本，版本參考 Github prophetstor-ai/alameda-ai 上的 releases
+> 改這行  `version: v0.3.11` \>
 >  `version: v0.3.14`
 >  存檔離開
 
