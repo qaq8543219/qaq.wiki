@@ -1,7 +1,7 @@
 # 打開 HPA executor    
 ## 改 config map   
 
-namespace alameda > Resources > Config Maps   
+Openshift 3.11 GUI 上 namespace alameda > Resources > Config Maps   
 
 edit alameda-executor-config 
 
@@ -26,7 +26,7 @@ namespace alameda > Pods > alameda-executor-xxxxxx-xxxx
 # 關閉 HPA executor    
 ## 改 config map   
 
-namespace alameda > Resources > Config Maps   
+Openshift 3.11 GUI 上 namespace alameda > Resources > Config Maps   
 
 edit alameda-executor-config 
 
@@ -45,4 +45,3 @@ edit alameda-executor-config
 ## reset executor pod    
 delete pod once      
 namespace alameda > Pods > alameda-executor-xxxxxx-xxxx     
-
