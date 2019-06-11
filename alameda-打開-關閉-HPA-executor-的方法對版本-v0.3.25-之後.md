@@ -1,0 +1,48 @@
+#打開 HPA executor    
+## 改 config map   
+
+namespace alameda > Resources > Config Maps   
+
+edit alameda-executor-config 
+
+>    enable: **true**
+
+
+    datahub:   
+      address: "alameda-datahub.alameda.svc"   
+      port: 50050   
+    executor:   
+      check-cycle: 3   # second   
+      expire-time: 300 # second   
+      enable: true   
+
+
+## reset pod    
+delete pod once      
+namespace alameda > Pods > alameda-executor-xxxxxx-xxxx     
+
+
+
+#關閉 HPA executor    
+## 改 config map   
+
+namespace alameda > Resources > Config Maps   
+
+edit alameda-executor-config 
+
+>    enable: **false**      
+
+
+    datahub:   
+      address: "alameda-datahub.alameda.svc"   
+      port: 50050   
+    executor:   
+      check-cycle: 3   # second   
+      expire-time: 300 # second   
+      enable: false   
+
+
+## reset pod    
+delete pod once      
+namespace alameda > Pods > alameda-executor-xxxxxx-xxxx     
+
