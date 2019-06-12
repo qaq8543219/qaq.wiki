@@ -1,5 +1,6 @@
 ### 參考 [okd 3.11 安裝 rook ceph 0.8 RBD storageClass](https://github.com/qaq8543219/qaq/wiki/okd-3.11-安裝-rook-ceph-0.8-RBD-storageClass) 將 cluster 組起來
 
+## kubernetes 1.14 的 storageclass 不支援 cephfs      
 ### 修改 filesystem.yaml  
 
     cd ~/rook/cluster/examples/kubernetes/ceph    
