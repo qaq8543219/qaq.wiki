@@ -1,4 +1,8 @@
+### 參考 [okd 3.11 安裝 rook ceph 0.8 RBD storageClass](https://github.com/qaq8543219/qaq/wiki/okd-3.11-安裝-rook-ceph-0.8-RBD-storageClass)
+
 ### 修改 filesystem.yaml  
+
+    cd ~/rook/cluster/examples/kubernetes/ceph    
 > 修改 **name: myfs** 為 **name: cephfs**   
 
      apiVersion: ceph.rook.io/v1beta1
