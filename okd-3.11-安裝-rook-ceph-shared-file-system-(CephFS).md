@@ -122,3 +122,7 @@
     cephfs-pv-claim   Bound     cephfs-pv-3   1Gi        RWX            cephfs         4s     
 
    
+### 參考資料
+[k8s 1.14 storageclass 支援清單](https://kubernetes.io/docs/concepts/storage/storage-classes/#)     
+[cephfs 第三方 provisioning 程式，給 storageclass 用的](https://github.com/kubernetes-incubator/external-storage/tree/master/ceph/cephfs/deploy)    
+[kubernetes cephfs ](https://xigang.github.io/2018/05/05/cephfs/)
