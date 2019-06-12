@@ -1,4 +1,5 @@
-## 利用[rook](https://github.com/rook/rook)部署[ceph](https://ceph.com)在[okd](https://www.okd.io) 3.11 上
+## 利用[rook](https://github.com/rook/rook)部署[ceph](https://ceph.com)在[okd](https://www.okd.io) 3.11 上   
+### 在4個 OKD compute node 上測試    
 ### 下載 rook repository 並切換到 release-0.8 的版本 
 
     # git clone https://github.com/rook/rook.git  
