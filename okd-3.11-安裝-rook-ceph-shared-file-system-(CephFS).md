@@ -1,4 +1,4 @@
-### 參考 [okd 3.11 安裝 rook ceph 0.8 RBD storageClass](https://github.com/qaq8543219/qaq/wiki/okd-3.11-安裝-rook-ceph-0.8-RBD-storageClass)
+### 參考 [okd 3.11 安裝 rook ceph 0.8 RBD storageClass](https://github.com/qaq8543219/qaq/wiki/okd-3.11-安裝-rook-ceph-0.8-RBD-storageClass) 將 cluster 組起來
 
 ### 修改 filesystem.yaml  
 
