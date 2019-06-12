@@ -1,5 +1,5 @@
 
-強制刪法:  
+方法1，強制刪法:  
 
     kubectl proxy  
     oc project <namespace>  
@@ -13,7 +13,7 @@
     --data-binary @tempfile http://127.0.0.1:8001/api/v1/namespaces/<namespace>/finalize  
 
 
-or     
+方法2，           
   
     oc edit ns <namespace>    
 
