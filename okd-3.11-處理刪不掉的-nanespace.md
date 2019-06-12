@@ -11,3 +11,24 @@
     curl --silent -H "Content-Type: application/json" \  
     -X PUT \  
     --data-binary @tempfile http://127.0.0.1:8001/api/v1/namespaces/<namespace>/finalize  
+
+
+or     
+  
+    oc edit ns <namespace>    
+
+> 把 finalizers: 裡的 kubernetes 移除
+
+    spec:    
+      finalizers:    
+      - kubernetes    
+    status:    
+      phase: Active     
+
+> 存檔    
+
+    spec:    
+      finalizers:    
+    status:    
+      phase: Active     
+
