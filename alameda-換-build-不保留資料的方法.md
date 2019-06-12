@@ -1,6 +1,9 @@
 ## 使用 的storageClass 是 [rook-ceph-block](https://github.com/rook/rook)
 ## 移除 alameda with namespace alameda
-### 建立檔案 alamedaservice.yaml 
+### 建立檔案 alamedaservice.yaml   
+> 確認一下 version 是目前使用的版本 `version: v0.3.11 `    
+> 確認一下 namespace 是安裝的路徑 `namespace: alameda`    
+
     apiVersion: federatorai.containers.ai/v1alpha1  
     kind: AlamedaService  
       metadata:  
@@ -29,8 +32,8 @@
 
 ### 確認 alamede 移掉, 如果還有就用 oc delete -n alamea <item> 來清掉
     oc get all -n alameda    
-    No resources found.
-
+    No resources found.    
+>沒清空的話可以使用 `oc -n alameda delete all --all` or `oc delete --force  --grace-period=0 project alameda`
 
 ## 修改 federatorai-operator
 
