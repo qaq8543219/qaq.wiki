@@ -4,5 +4,6 @@
 
 >Install the latest release version of OLM for okd
 
-    oc create -f deploy/okd/manifests/latest/
 
+    cd operator-lifecycle-manager    
+    oc create -f deploy/okd/manifests/latest/
