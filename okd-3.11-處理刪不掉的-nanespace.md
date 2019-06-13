@@ -23,12 +23,12 @@
       finalizers:    
       - kubernetes    
     status:    
-      phase: Active     
+      phase: Delete     
 
 > 存檔    
 
     spec:    
       finalizers:    
     status:    
-      phase: Active     
+      phase: Delete         
 
