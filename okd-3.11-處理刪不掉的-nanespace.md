@@ -13,7 +13,7 @@
     --data-binary @tempfile http://127.0.0.1:8001/api/v1/namespaces/<namespace>/finalize  
 
 
-方法2，           
+方法2，強制刪法:              
   
     oc edit ns <namespace>    
 
@@ -27,5 +27,4 @@
 
     spec:    
       finalizers:    
-
 
