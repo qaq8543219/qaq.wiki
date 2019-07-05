@@ -8,7 +8,7 @@
 
 ### expose nginx service port 80
 
-    ubectl -n nginx create service nodeport nginx --tcp=80:80    
+    kubectl -n nginx create service nodeport nginx --tcp=80:80    
 
 ### get pod and service port 
 
