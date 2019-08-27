@@ -1,5 +1,5 @@
 ### intro
-Sphinx is an automation tool to generate the document for developer make a comment for programs.
+Sphinx is an automation tool to generate the document for developer to make a comment and guide both at once.
 It based on python and reStructuredText format.
 
 ### installation from official web page
