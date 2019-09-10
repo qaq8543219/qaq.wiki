@@ -66,7 +66,9 @@
     #   password: SDBDMktaT0U=
     #   username: YWRtaW5AYWNtZS5jb20=
     # kind: Secret
-    # use base64 decode to retrieve redis ui password & user
+    # user is admin@acme.com
+    # use base64 decode to retrieve redis ui password
+[base64 decode online](https://www.base64decode.org)
 
 ## now we can build a database on the redis cluster 
 
