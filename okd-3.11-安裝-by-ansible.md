@@ -8,7 +8,8 @@
 
     git clone https://github.com/James-Lin-prophetstor/installcentos.git
     cd installcentos  
-### master上執行 prepare script
+
+### master上執行 prepare script with option 1
 
     bash prepare.sh  
     Is opehshift master node?
@@ -16,7 +17,7 @@
     2) Compute node only.
     1
 
-### compute 執行 prepare script
+### compute 執行 prepare script with option 2
 
 
     bash prepare.sh  
