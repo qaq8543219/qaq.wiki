@@ -41,6 +41,7 @@ master 的 ssh terminal 執行
 
 ### 修改 master 上的 inventory-4nodes.ini 檔案
     cd ~/installcentos  
+    # 只需要修正 ip address 
 >檔案格式  
 
     [OSEv3:children]  
