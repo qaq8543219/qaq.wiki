@@ -1,4 +1,4 @@
-## [redis official installation steps](https://docs.redislabs.com/latest/platforms/openshift/)
+## [Redis official installation steps of OpenShift](https://docs.redislabs.com/latest/platforms/openshift/)
 
 ## download redis build
 
