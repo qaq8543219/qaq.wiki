@@ -106,4 +106,6 @@ master 的 ssh terminal 執行
     oc login -u system:admin  
     oc adm policy add-cluster-role-to-user cluster-admin admin  
 
+## 失敗的清除方式
 
+   ansible-playbook -i inventory-4nodes.ini openshift-ansible/playbooks/adhoc/uninstall.yml
