@@ -4,27 +4,39 @@
 172.31.1.3 compute  
 172.31.1.4 compute  
 
-### 下載script 
+### 每個 node 都要執行的東西:
 
-    git clone https://github.com/James-Lin-prophetstor/installcentos.git
-    cd installcentos  
+    yum install -y  wget git zile nano net-tools docker-1.13.1\
+				bind-utils iptables-services \
+				bridge-utils bash-completion \
+				kexec-tools sos psacct openssl-devel \
+				httpd-tools NetworkManager \
+				python-cryptography python2-pip python-devel  python-passlib \
+				java-1.8.0-openjdk-headless "@Development Tools"
 
-### master上執行 prepare script with option 1
+	yum -y install epel-release
+	sed -i -e "s/^enabled=1/enabled=0/" /etc/yum.repos.d/epel.repo
 
-    bash prepare.sh  
-    Is opehshift master node?
-    1) Master and Compute node.
-    2) Compute node only.
-    1
+	systemctl restart docker
+	systemctl enable docker
 
-### compute 執行 prepare script with option 2
+	ssh-keygen -q -f ~/.ssh/id_rsa -N ""
+
+### master上要特別執行的東西:
+
+    yum install -y git \
+                   pyOpenSSL
+				   
+    curl -o ansible.rpm https://releases.ansible.com/ansible/rpm/release/epel-7-x86_64/ansible-2.6.5-1.el7.ans.noarch.rpm
+    yum -y --enablerepo=epel install ansible.rpm
+    export VERSION=3.11
+    git clone https://github.com/openshift/openshift-ansible.git
+    cd openshift-ansible && git fetch && git checkout release-${VERSION}
+
+	mkdir -p /etc/origin/master/
+	touch /etc/origin/master/htpasswd
 
 
-    bash prepare.sh  
-    Is opehshift master node?
-    1) Master and Compute node.
-    2) Compute node only.
-    2  
 ### 每台機器都做 copy ssh key 的動作
     for IP in 1 2 3 4; do ssh-copy-id 172.31.1.$IP ; done
 ### 加 host 到 master 那台的 /etc/hosts
@@ -39,9 +51,8 @@ master 的 ssh terminal 執行
 
     for IP in 2 3 4 ; do scp /etc/hosts root@172.31.1.${IP}:/etc/hosts ; done
 
-### 修改 master 上的 inventory-4nodes.ini 檔案
-    cd ~/installcentos  
-    # 只需要修正 ip address 
+### 修改 master 上的 inventoryini 檔案
+
 >檔案格式  
 
     [OSEv3:children]  
@@ -98,9 +109,9 @@ master 的 ssh terminal 執行
 
 ### 利用 ansible 安裝
 
-    cd installcentos
-    ansible-playbook -i inventory-4nodes.ini openshift-ansible/playbooks/prerequisites.yml  
-    ansible-playbook -i inventory-4nodes.ini openshift-ansible/playbooks/deploy_cluster.yml  
+    
+    ansible-playbook -i inventory.ini openshift-ansible/playbooks/prerequisites.yml  
+    ansible-playbook -i inventory.ini openshift-ansible/playbooks/deploy_cluster.yml  
 
 ## 建立 openshift admin 帳號
 
@@ -110,4 +121,4 @@ master 的 ssh terminal 執行
 
 ## 失敗的清除方式
 
-    ansible-playbook -i inventory-4nodes.ini openshift-ansible/playbooks/adhoc/uninstall.yml
+    ansible-playbook -i inventory.ini openshift-ansible/playbooks/adhoc/uninstall.yml
