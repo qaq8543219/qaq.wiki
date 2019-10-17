@@ -33,8 +33,6 @@
     git clone https://github.com/openshift/openshift-ansible.git
     cd openshift-ansible && git fetch && git checkout release-${VERSION}
 
-	mkdir -p /etc/origin/master/
-	touch /etc/origin/master/htpasswd
 
 
 ### 每台機器都做 copy ssh key 的動作
@@ -107,9 +105,11 @@ master 的 ssh terminal 執行
     openshift_master_default_subdomain=apps.172.31.1.1.nip.io  
     openshift_master_api_port=8443  
 
-### 利用 ansible 安裝
+### 在 master 上利用 ansible 安裝
 
-    
+    mkdir -p /etc/origin/master/
+    touch /etc/origin/master/htpasswd
+
     ansible-playbook -i inventory.ini openshift-ansible/playbooks/prerequisites.yml  
     ansible-playbook -i inventory.ini openshift-ansible/playbooks/deploy_cluster.yml  
 
