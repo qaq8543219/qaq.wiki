@@ -71,8 +71,7 @@ master 的 ssh terminal 執行
     172.31.1.4 openshift_node_group_name="node-config-compute"  
     
     [OSEv3:vars]  
-    openshift_additional_repos=[{'id': 'centos-paas', 'name': 'centos-paas', 'baseurl'   
-    :'https://buildlogs.centos.org/centos/7/paas/x86_64/openshift-origin311', 'gpgcheck' :'0', 'enabled' :'1'}]  
+    openshift_additional_repos=[{'id': 'centos-paas', 'name': 'centos-paas', 'baseurl': 'https://buildlogs.centos.org/centos/7/paas/x86_64/openshift-origin311', 'gpgcheck' :'0', 'enabled' :'1'}]  
     
     ansible_ssh_user=root  
     enable_excluders=False  
@@ -97,8 +96,7 @@ master 的 ssh terminal 執行
     openshift_metrics_install_metrics=True  
     openshift_logging_install_logging=False  
     
-    openshift_master_identity_providers=[{'name': 'htpasswd_auth', 'login': 'true', 'challenge': 'true', 'kind':  
-     'HTPasswdPasswordIdentityProvider'}]  
+    openshift_master_identity_providers=[{'name': 'htpasswd_auth', 'login': 'true', 'challenge': 'true', 'kind': 'HTPasswdPasswordIdentityProvider'}]  
     openshift_master_htpasswd_file='/etc/origin/master/htpasswd'  
     
     openshift_public_hostname=172.31.1.1  
