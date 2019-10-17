@@ -89,8 +89,7 @@ Openshift 3.9 by ansible
     openshift_disable_check=disk_availability,docker_storage,memory_availability,docker_image_availability
     openshift_clock_enabled=true
      
-    openshift_master_identity_providers=[{'name': 'htpasswd_auth', 'login': 'true', 'challenge': 'true', 'kind': 
-    'HTPasswdPasswordIdentityProvider', 'filename': '/etc/origin/master/htpasswd'}]
+    openshift_master_identity_providers=[{'name': 'htpasswd_auth', 'login': 'true', 'challenge': 'true', 'kind': 'HTPasswdPasswordIdentityProvider', 'filename': '/etc/origin/master/htpasswd'}]
     
     containerized=True
     openshift_public_hostname=172.31.5.141
