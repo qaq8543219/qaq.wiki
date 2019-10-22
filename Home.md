@@ -14,3 +14,5 @@ Index
 [okd-3.11-安裝-by-ansible](https://github.com/qaq8543219/qaq/wiki/okd-3.11-安裝-by-ansible)
 
 [okd-3.11-安裝-OLM-(Operator-Lifecycle-Manager)](https://github.com/qaq8543219/qaq/wiki/okd-3.11-安裝-OLM-(Operator-Lifecycle-Manager))
+
+[okd-3.11-安裝-rook-ceph-0.8-RBD-storageClass](https://github.com/qaq8543219/qaq/wiki/okd-3.11-安裝-rook-ceph-0.8-RBD-storageClass)
