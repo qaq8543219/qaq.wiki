@@ -10,3 +10,5 @@ Index
 [k8s-deploy-nginx](https://github.com/qaq8543219/qaq/wiki/k8s-deploy-nginx)
 
 [k8s-deploy-redis-enterprise-cluster](https://github.com/qaq8543219/qaq/wiki/k8s-deploy-redis-enterprise-cluster)
+
+[okd-3.11-安裝-by-ansible](https://github.com/qaq8543219/qaq/wiki/okd-3.11-安裝-by-ansible)
