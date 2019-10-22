@@ -24,3 +24,5 @@ Index
 [okd 3.11 安裝 helm-tiller](https://github.com/qaq8543219/qaq/wiki/okd-3.11-安裝-tiller)
 
 [okd 3.11 快速佈署 tomcat-8.5.41](https://github.com/qaq8543219/qaq/wiki/okd-3.11-安裝-tomcat-8.5.41)
+
+[okd 3.11 處理刪不掉的 nanespace](https://github.com/qaq8543219/qaq/wiki/okd-3.11-處理刪不掉的-nanespace)
