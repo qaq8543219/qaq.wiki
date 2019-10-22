@@ -1,9 +1,14 @@
 # EFK
-[the AWS EFK introductions](https://eksworkshop.com/logging/)
+* [the AWS EFK introductions](https://eksworkshop.com/logging/)
 * E = Elasticsearch
-    * Elasticsearch 
+    * Elasticsearch 是一個數據搜索引擎
 *  F = Fluentd
+    * Fluentd 是資料收集中心
 *  K = Kibana
+    * Kibana 是分析工具
+
+![EFK relation](https://lh3.googleusercontent.com/-d5gQhHd4ylM/WSKepoR8vPI/AAAAAAAAKyc/0BxPY3iDqEkpUttT907x5q__p1z2Cgy1wCHM/I/14943188485356.jpg)
+
 
 # Deployment
 * on k8s
