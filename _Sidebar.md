@@ -1,1 +1,1 @@
-[Home](https://github.com/qaq8543219/qaq/wiki)
+[Home page](https://github.com/qaq8543219/qaq/wiki)
