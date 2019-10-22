@@ -1,5 +1,6 @@
 # EFK
-* [the AWS EFK introductions](https://eksworkshop.com/logging/)
+EFK 的作用是收集伺服器，作業系，資料庫，網路服務軟體產的的 events，logs，status
+放進搜尋引擎中提供使用者下載分析，或是利用 kibana 做報表整理方便管理。 [AWS EFK 的介紹](https://eksworkshop.com/logging/)
 * E = Elasticsearch
     * Elasticsearch 是一個數據搜索引擎
 *  F = Fluentd
