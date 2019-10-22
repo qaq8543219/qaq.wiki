@@ -23,4 +23,4 @@ reference
 * [sphinx (read the docs)](https://github.com/qaq8543219/qaq/wiki/sphinx----read-the-docs)
 * [寫 git wiki 的方法](https://github.com/qaq8543219/qaq/wiki/0章---寫-git-wiki-的方法)
 * [go language installation on CentOS-7](https://github.com/qaq8543219/qaq/wiki/go-language-installation-on-CentOS-7)
-[EFK(elasticsearch、fluent、kibana)](https://github.com/qaq8543219/qaq/wiki/EFK)
+* [EFK(elasticsearch、fluent、kibana)](https://github.com/qaq8543219/qaq/wiki/EFK)
