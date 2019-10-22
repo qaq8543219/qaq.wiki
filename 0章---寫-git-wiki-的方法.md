@@ -1,3 +1,5 @@
+[git wiki 更完整的教學](https://lpd-ios.github.io/2017/07/11/GitHub-Wiki-Introduction/)
+
 # * 用 # 號來設定標題  
 `# 大標題`    
 樣式:  
