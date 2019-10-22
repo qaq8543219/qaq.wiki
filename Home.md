@@ -6,3 +6,5 @@ Index
 [go-language-installation-on-CentOS-7](https://github.com/qaq8543219/qaq/wiki/go-language-installation-on-CentOS-7)
 
 [k8s-delete-many-pods-failed-into-Evicted-status](https://github.com/qaq8543219/qaq/wiki/k8s-delete-many-pods-failed-into-Evicted-status)
+
+[k8s-deploy-nginx](https://github.com/qaq8543219/qaq/wiki/k8s-deploy-nginx)
