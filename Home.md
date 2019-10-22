@@ -1,20 +1,20 @@
 
 Index
 
-[0章---寫-git-wiki-的方法](https://github.com/qaq8543219/qaq/wiki/0章---寫-git-wiki-的方法)
+[寫 git wiki 的方法](https://github.com/qaq8543219/qaq/wiki/0章---寫-git-wiki-的方法)
 
-[go-language-installation-on-CentOS-7](https://github.com/qaq8543219/qaq/wiki/go-language-installation-on-CentOS-7)
+[go language installation on CentOS-7](https://github.com/qaq8543219/qaq/wiki/go-language-installation-on-CentOS-7)
 
-[k8s-delete-many-pods-failed-into-Evicted-status](https://github.com/qaq8543219/qaq/wiki/k8s-delete-many-pods-failed-into-Evicted-status)
+[k8s delete many pods failed into Evicted status](https://github.com/qaq8543219/qaq/wiki/k8s-delete-many-pods-failed-into-Evicted-status)
 
-[k8s-deploy-nginx](https://github.com/qaq8543219/qaq/wiki/k8s-deploy-nginx)
+[k8s deploy nginx](https://github.com/qaq8543219/qaq/wiki/k8s-deploy-nginx)
 
-[k8s-deploy-redis-enterprise-cluster](https://github.com/qaq8543219/qaq/wiki/k8s-deploy-redis-enterprise-cluster)
+[k8s deploy redis enterprise cluster](https://github.com/qaq8543219/qaq/wiki/k8s-deploy-redis-enterprise-cluster)
 
-[okd-3.11-安裝-by-ansible](https://github.com/qaq8543219/qaq/wiki/okd-3.11-安裝-by-ansible)
+[okd-3.11 installation by ansible](https://github.com/qaq8543219/qaq/wiki/okd-3.11-安裝-by-ansible)
 
-[okd-3.11-安裝-OLM-(Operator-Lifecycle-Manager)](https://github.com/qaq8543219/qaq/wiki/okd-3.11-安裝-OLM-(Operator-Lifecycle-Manager))
+[okd 3.11 install  OLM(Operator-Lifecycle-Manager)](https://github.com/qaq8543219/qaq/wiki/okd-3.11-安裝-OLM-(Operator-Lifecycle-Manager))
 
-[okd-3.11-安裝-rook-ceph-0.8-RBD-storageClass](https://github.com/qaq8543219/qaq/wiki/okd-3.11-安裝-rook-ceph-0.8-RBD-storageClass)
+[okd 3.11 install  rook-ceph-0.8-RBD-storageClass](https://github.com/qaq8543219/qaq/wiki/okd-3.11-安裝-rook-ceph-0.8-RBD-storageClass)
 
-[okd-3.11-安裝-rook-ceph-shared-file-system-(CephFS)](https://github.com/qaq8543219/qaq/wiki/okd-3.11-安裝-rook-ceph-shared-file-system-(CephFS))
+[okd 3.11 install rook-ceph-0.8 shared-file-system(CephFS)](https://github.com/qaq8543219/qaq/wiki/okd-3.11-安裝-rook-ceph-shared-file-system-(CephFS))
