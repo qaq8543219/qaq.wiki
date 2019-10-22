@@ -20,12 +20,16 @@ Add the following into the the configuration inventory.ini.
     oc get pod  -n openshift-logging
     NAME                                      	READY     STATUS    RESTARTS   AGE
     logging-es-data-master-wv0z8p8j-1-dz5c4   	2/2       Running   0          	46m
-    logging-es-data-master-wv0z8p8j-1-vgfb7   	2/2       Running   0          	1h
     logging-fluentd-c75dr                     	1/1       Running   0          	1h
     logging-fluentd-ksml7                  	1/1       Running   0          	1h
     logging-fluentd-zctpx                     	1/1       Running   0          	1h
     logging-kibana-1-k598v                    	2/2       Running   0          	1h
 
+### get the url link
+
+    oc get route -n openShift-logging
+    NAME             HOST/PORT                         PATH      SERVICES         PORT      TERMINATION          WILDCARD
+    logging-kibana   kibana.apps.172.31.4.115.nip.io             logging-kibana   <all>     reencrypt/Redirect   None
 ### Remove EFK by ansible playbook.
 
     ansible-playbook -i inventory.ini openshift-ansible/playbooks/openshift-logging/config.yml \
