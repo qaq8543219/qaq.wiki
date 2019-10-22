@@ -20,3 +20,5 @@ Index
 [okd 3.11 install rook-ceph-0.8 shared-file-system(CephFS)](https://github.com/qaq8543219/qaq/wiki/okd-3.11-安裝-rook-ceph-shared-file-system-(CephFS))
 
 [okd 3.11 安裝 spark-cluster](https://github.com/qaq8543219/qaq/wiki/okd-3.11-安裝-spark-cluster)
+
+[okd 3.11 安裝 helm-tiller](https://github.com/qaq8543219/qaq/wiki/okd-3.11-安裝-tiller)
