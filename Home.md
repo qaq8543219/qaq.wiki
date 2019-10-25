@@ -1,7 +1,7 @@
 container
 ----
 *  k8s
-    * [k8s delete many pods failed into Evicted status](https://github.com/qaq8543219/qaq/wiki/k8s-delete-many-pods-failed-into-Evicted-status)
+    * [Delete evicted pods](https://github.com/qaq8543219/qaq/wiki/Delete-evicted-pods)
     * [k8s deploy nginx](https://github.com/qaq8543219/qaq/wiki/k8s-deploy-nginx)
     * [k8s deploy redis enterprise cluster](https://github.com/qaq8543219/qaq/wiki/k8s-deploy-redis-enterprise-cluster)
 * okd/openshift
