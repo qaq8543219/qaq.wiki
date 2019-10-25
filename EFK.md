@@ -14,6 +14,6 @@ EFK 的作用是收集伺服器，作業系，資料庫，網路服務軟體產�
 # Deployment
 * on k8s
     * [How To Set Up an Elasticsearch, Fluentd and Kibana (EFK) Logging Stack on Kubernetes](https://www.digitalocean.com/community/tutorials/how-to-set-up-an-elasticsearch-fluentd-and-kibana-efk-logging-stack-on-kubernetes#step-2-—-creating-the-elasticsearch-statefulset)
-
+    * [Kubernetes 純手動部署與設定 EFK](https://ithelp.ithome.com.tw/articles/10222671)
 * on okd
     * [okd 3.11 original logging by ansible](https://github.com/qaq8543219/qaq/wiki/okd-3.11-安裝-original-logging(EFK))
